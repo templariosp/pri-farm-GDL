@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CropData" format=3 uid="uid://dc44u43us57sc"]
+
+[ext_resource type="Script" uid="uid://drwkdgbekh556" path="res://Scripts/crop_data.gd" id="1_q6xyw"]
+[ext_resource type="Texture2D" uid="uid://c5iedsyd4sbq8" path="res://Sprites/Crops/Corn/corn_growth_0.tres" id="1_ugyjk"]
+[ext_resource type="Texture2D" uid="uid://c0d1qbmi2w8xh" path="res://Sprites/Crops/Corn/corn_growth_1.tres" id="2_q12lu"]
+[ext_resource type="Texture2D" uid="uid://cbt2mfd1naft8" path="res://Sprites/Crops/Corn/corn_growth_2.tres" id="3_lkqv1"]
+[ext_resource type="Texture2D" uid="uid://b5acet1j6p7yu" path="res://Sprites/Crops/Corn/corn_growth_3.tres" id="4_78xng"]
+[ext_resource type="Texture2D" uid="uid://yyu53i7hmv7h" path="res://Sprites/Crops/Corn/corn_growth_4.tres" id="5_5ixh3"]
+
+[resource]
+script = ExtResource("1_q6xyw")
+growth_sprites = Array[Texture]([ExtResource("1_ugyjk"), ExtResource("2_q12lu"), ExtResource("3_lkqv1"), ExtResource("4_78xng"), ExtResource("5_5ixh3")])
+metadata/_custom_type_script = "uid://drwkdgbekh556"
